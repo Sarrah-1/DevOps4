@@ -1,7 +1,5 @@
 # Lab 4 Git : Maîtriser l'Intégration Continue avec GitHub Actions
 
-Dépôt : `https://github.com/lahsainiyassine/lab4-git`
-
 Application Node.js (`index.js` + `index.test.js`) automatisée avec **GitHub Actions** (`.github/workflows/ci.yml` : déclencheurs `push`, `pull_request`, `workflow_dispatch`, `actions/checkout@v4`, `actions/setup-node@v4`, `npm test`).
 
 ## Commandes principales
